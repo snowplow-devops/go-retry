@@ -75,7 +75,7 @@ The Makefile covers the common tasks:
 
 ## Copyright and license
 
-Copyright (c) 2021-2026 Snowplow Analytics Ltd. All rights reserved.
+Copyright (c) 2021-current Snowplow Analytics Ltd. All rights reserved.
 
 Licensed under the [Apache License, Version 2.0][license] (the "License");
 you may not use this software except in compliance with the License.

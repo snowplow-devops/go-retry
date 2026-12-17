@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-17
+
+### Added
+
+- Greptile change management config (`.greptile/`).
+
+### Changed
+
+- README copyright now reads `2021-current`, so it no longer needs a yearly update.
+
 ### Security
 
 - CI now runs only on pull requests and pushes to `master`, with a read-only `GITHUB_TOKEN`.
@@ -60,6 +70,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release.
 
-[unreleased]: https://github.com/snowplow-devops/go-retry/compare/0.2.0...HEAD
+[unreleased]: https://github.com/snowplow-devops/go-retry/compare/0.2.1...HEAD
+[0.2.1]: https://github.com/snowplow-devops/go-retry/compare/0.2.0...0.2.1
 [0.2.0]: https://github.com/snowplow-devops/go-retry/compare/0.1.0...0.2.0
 [0.1.0]: https://github.com/snowplow-devops/go-retry/releases/tag/0.1.0
